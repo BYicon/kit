@@ -2,9 +2,9 @@
 
 **在空白输入框里输入 `/kit`，选好要做的事，再发送。** 九条命令覆盖方案讨论、收益增长、代码优化、上线观察和日常检查。选中命令后还可以补一句，指定要处理的对象、范围或时长。
 
-![在 Codex 输入 /kit 后，菜单列出八条快捷命令及中文说明](docs/kit-menu-177f4e39.png)
+![在 Codex 输入 /kit 后，菜单列出九条快捷命令及中文说明，当前高亮「定方案」](docs/kit-menu-c2bda0bd.png)
 
-*截图为旧版菜单。新版使用「50% 代码精简」「100X 性能挑战」两个新名称，并新增 [💰 10X 收益挑战](prompts/kit-growth.md)。*
+*图中高亮的是「💡 定方案」。选中后，在命令后写下需求即可。*
 
 > [!IMPORTANT]
 > Kit 是个人维护的 [Custom Prompts（自定义提示词）](https://learn.chatgpt.com/docs/custom-prompts) 合集。OpenAI 已将这项功能标记为弃用，建议新工作流采用 [Skills](https://learn.chatgpt.com/docs/build-skills)。截图中的桌面端仍能使用，其他版本和客户端可能不支持。
