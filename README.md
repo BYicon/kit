@@ -4,7 +4,7 @@
 
 ![在 Codex 输入 /kit 后，菜单列出八条快捷命令及中文说明](docs/kit-menu-177f4e39.png)
 
-*图中展示了原有的八条命令。第九条是 [💰 十倍收益挑战](prompts/kit-growth.md)，已安装图中八条命令的用户只需补装 `kit-growth.md`。*
+*截图为旧版菜单。新版使用「50% 代码精简」「100X 性能挑战」两个新名称，并新增 [💰 10X 收益挑战](prompts/kit-growth.md)。*
 
 > [!IMPORTANT]
 > Kit 是个人维护的 [Custom Prompts（自定义提示词）](https://learn.chatgpt.com/docs/custom-prompts) 合集。OpenAI 已将这项功能标记为弃用，建议新工作流采用 [Skills](https://learn.chatgpt.com/docs/build-skills)。截图中的桌面端仍能使用，其他版本和客户端可能不支持。
@@ -51,16 +51,16 @@ cp -n kit/prompts/kit-*.md "$dest/"
 | [💡 定方案](prompts/kit-plan.md) | `/prompts:kit-plan` | 想法还没理清，先讨论取舍，再整理成可复制的任务描述。 |
 | [🧠 重想方案](prompts/kit-rethink.md) | `/prompts:kit-rethink` | 现有做法陷入瓶颈，从目标和必要条件出发，重新比较方案。 |
 | [📋 讲改动](prompts/kit-explain.md) | `/prompts:kit-explain` | 想知道改了什么、为什么改、效果如何，以及哪些结果还没验证。 |
-| [✂️ 砍代码](prompts/kit-cut.md) | `/prompts:kit-cut` | 保持功能效果一模一样，去掉50%代码。先定方案，确认后再改 |
-| [⚡ 百倍性能挑战](prompts/kit-speed.md) | `/prompts:kit-speed` | 保持功能效果一模一样，提升100倍性能。先定方案，确认后再改 |
-| [💰 十倍收益挑战](prompts/kit-growth.md) | `/prompts:kit-growth` | 让当前项目的收益提升10倍，先定方案，确认后再改 |
+| [✂️ 50% 代码精简](prompts/kit-cut.md) | `/prompts:kit-cut` | 保持功能效果一模一样，去掉50%代码。先定方案，确认后再改 |
+| [⚡ 100X 性能挑战](prompts/kit-speed.md) | `/prompts:kit-speed` | 保持功能效果一模一样，提升100倍性能。先定方案，确认后再改 |
+| [💰 10X 收益挑战](prompts/kit-growth.md) | `/prompts:kit-growth` | 让当前项目的收益提升10倍，先定方案，确认后再改 |
 | [👀 盯上线](prompts/kit-watch.md) | `/prompts:kit-watch` | 部署后只读观察已有日志和指标，默认 5 分钟，发现异常及时报告。 |
 | [🔍 查文案](prompts/kit-copy.md) | `/prompts:kit-copy` | 检查页面上的技术细节和难懂文案，先给替换建议，确认后才修改。 |
 | [🖼️ 压图片](prompts/kit-image.md) | `/prompts:kit-image` | 优先无损压缩，保持格式和画质，默认另存副本，覆盖前确认。 |
 
-## 十倍收益挑战怎么用
+## 如何使用 10X 收益挑战
 
-选中「💰 十倍收益挑战」后，可以补充你关心的收益指标、时间和预算。
+选中「💰 10X 收益挑战」后，可以补充你关心的收益指标、时间和预算。
 
 ```text
 /prompts:kit-growth 以月毛利为目标，分析未来一年如何做到现在的 10 倍。优先考虑不增加广告预算的方案。
@@ -72,7 +72,7 @@ cp -n kit/prompts/kit-*.md "$dest/"
 
 ## 什么情况下会修改文件？
 
-**「砍代码」和「百倍性能挑战」默认先给方案，等你确认。** 直接发送命令即可，不用先调用「定方案」。第一步只读代码、依赖和现有数据。方案会列出每项改动的理由、预计收益、风险、验证方法和恢复办法。缺少性能数据时，先说明如何测量。
+**「50% 代码精简」和「100X 性能挑战」默认先给方案，等你确认。** 直接发送命令即可，不用先调用「定方案」。第一步只读代码、依赖和现有数据。方案会列出每项改动的理由、预计收益、风险、验证方法和恢复办法。缺少性能数据时，先说明如何测量。
 
 | 方案出来后怎么选 | 接下来会发生什么 |
 | --- | --- |
