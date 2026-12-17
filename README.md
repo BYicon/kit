@@ -2,9 +2,9 @@
 
 **在空白输入框里输入 `/kit`，选好要做的事，再发送。** 八条命令覆盖方案讨论、代码优化、上线观察和日常检查。选中命令后还可以补一句，指定要处理的对象、范围或时长。
 
-![在 Codex 桌面端输入 /kit 后，菜单列出八条带中文说明的快捷命令](docs/kit-menu.png)
+![Codex 对话中展示「砍代码」和「百倍性能挑战」的说明，输入框中已键入 /kit](docs/kit-menu.png)
 
-*图为 macOS 桌面端的早期菜单。输入 `/kit` 即可筛选八个选项，部分命令的说明现已更新。*
+*「砍代码」和「百倍性能挑战」默认先定方案，等你确认后再改。*
 
 > [!IMPORTANT]
 > Kit 是个人维护的 [Custom Prompts（自定义提示词）](https://learn.chatgpt.com/docs/custom-prompts) 合集。OpenAI 已将这项功能标记为弃用，建议新工作流采用 [Skills](https://learn.chatgpt.com/docs/build-skills)。截图中的桌面端仍能使用，其他版本和客户端可能不支持。
